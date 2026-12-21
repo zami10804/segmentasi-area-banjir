@@ -22,16 +22,6 @@ PAIRING_LABELS = {
     "unreadable": "Gambar tidak bisa dibaca (dilewati)",
 }
 MASK_HELP = "Nama file harus sama dengan gambarnya, misalnya 1.jpg dan 1.png."
-# Jarak kosong bawaan Streamlit di bagian atas terlalu besar. Jika panel kiri tertutup atau layar
-# sempit, sisakan 4rem agar judul tidak tertutup bilah atas.
-COMPACT_TOP = """<style>
-[data-testid="stMainBlockContainer"] { padding-top: 4rem; }
-@media (min-width: 769px) {
-  .stApp:has([data-testid="stSidebar"][data-collapsed="false"]) [data-testid="stMainBlockContainer"] { padding-top: 2rem; }
-}
-[data-testid="stMainBlockContainer"] h1 { padding-top: 0; }
-[data-testid="stSidebarHeader"] { height: 2rem; margin-bottom: 0; padding-top: 0; padding-bottom: 0; }
-</style>"""
 state = st.session_state
 
 
@@ -360,7 +350,6 @@ def prepare_selection(available):
 
 def main():
     st.set_page_config(page_title="MyPCD: Segmentasi Area Banjir", layout="wide")
-    st.html(COMPACT_TOP)
     prepare_session()
     available = list_datasets()
     prepare_selection(available)
