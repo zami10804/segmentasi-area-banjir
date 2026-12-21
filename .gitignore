@@ -1,0 +1,6 @@
+.venv/
+venv/
+__pycache__/
+.DS_Store
+.streamlit/secrets.toml
+*.h5

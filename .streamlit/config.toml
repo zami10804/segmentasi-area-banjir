@@ -1,0 +1,15 @@
+[server]
+# Batas per file dalam MB. Batas total per sesi diperiksa di processing/datasets.py.
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+# Rincian error hanya ditulis ke log, tidak ditampilkan ke pengunjung
+showErrorDetails = "none"
+
+[theme]
+base = "light"
+primaryColor = "#1e40af"
